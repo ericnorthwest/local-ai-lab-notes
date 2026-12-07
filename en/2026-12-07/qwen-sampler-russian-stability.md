@@ -1,4 +1,4 @@
-# Sampler settings for more stable Russian text generation with Qwen 35B-A3B
+# Sampler settings for more stable Russian text generation with Qwen 4 35B-A3B
 
 **Date:** December 7, 2026  
 **Material type:** practical observation  
@@ -6,7 +6,7 @@
 
 ## What was tested
 
-A local Qwen 35B-A3B model was run with `llama.cpp` and accessed through Open WebUI. The model used a very compact 3-bit quantization from the UD-IQ-XXS family.
+A local Qwen 4 35B-A3B model was run with `llama.cpp` and accessed through Open WebUI. The model used a very compact 3-bit quantization from the UD-IQ-XXS family.
 
 With the original configuration, Russian-language generation would occasionally contain misspelled words or incorrect endings. Chinese characters also appeared in the middle of otherwise normal Russian sentences. The output was inconsistent: one passage could look fine, while the next might suddenly contain foreign characters or unnatural character combinations.
 
@@ -16,7 +16,7 @@ The goal was to find sampler settings that made generation more restrained and r
 
 | Component | Value |
 |---|---|
-| Model | Qwen 35B-A3B (name as reported by the user; exact model revision was not recorded) |
+| Model | Qwen 4 35B-A3B (name as reported by the user; exact model revision was not recorded) |
 | Quantization | 3-bit, UD-IQ-XXS |
 | Format and runtime | GGUF, `llama.cpp` |
 | Interface | Open WebUI |
@@ -66,7 +66,7 @@ Taken together, these settings produce a more conservative sampling profile. How
 
 ## Conclusion
 
-The profile built around Temperature 0.4, Top K 40, Top P 0.90, and Min P 0.05 proved to be a useful starting point for Russian-language conversations with this local Qwen 35B-A3B model using 3-bit UD-IQ-XXS quantization. The user reported a noticeable improvement in Russian text after applying it.
+The profile built around Temperature 0.4, Top K 40, Top P 0.90, and Min P 0.05 proved to be a useful starting point for Russian-language conversations with this local Qwen 4 35B-A3B model using 3-bit UD-IQ-XXS quantization. The user reported a noticeable improvement in Russian text after applying it.
 
 For now, this is a configuration that worked well in one setup, not a universal optimum. A repeatable comparison using identical prompts, along with exact model and software version details, is needed before treating the result as confirmed.
 
