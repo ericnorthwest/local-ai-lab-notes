@@ -45,8 +45,8 @@ local-ai-lab-notes/
 
 ### Русский оригинал
 
-- [Настройка сэмплера для более стабильной генерации русского текста в Qwen 35B-A3B](ru/2026-12-07/qwen-sampler-russian-stability.md)
+- [Настройка сэмплера для более стабильной генерации русского текста в Qwen 4 35B-A3B](ru/2026-12-07/qwen-sampler-russian-stability.md)
 
 ### English
 
-- [Sampler settings for more stable Russian text generation with Qwen 35B-A3B](en/2026-12-07/qwen-sampler-russian-stability.md)
+- [Sampler settings for more stable Russian text generation with Qwen 4 35B-A3B](en/2026-12-07/qwen-sampler-russian-stability.md)
